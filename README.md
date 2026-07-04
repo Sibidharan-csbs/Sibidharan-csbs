@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-**<h1 align="center">Hi there, I'm Sibidharan S 👋</h1>
+<h1 align="center">Hi there, I'm Sibidharan S 👋</h1>
 <h3 align="center">Full Stack Developer | CSBS Undergraduate | Building things end-to-end</h3>
 
 <p align="center">
@@ -97,7 +97,8 @@ Here are some ideas to get you started:
 - ✅ Software Testing — **NPTEL**
 - ✅ Hashgraph Developer Certification — Blockchain & Decentralized Technologies
 - 🥇 Gold Certification, **RPA Developer Foundation** — FutureSkills Prime (75%)
-- 🌐 Certified System Administrator — **ServiceNow** *(in progress)*
+- 🌐 **Certified System Administrator (CSA)** — ServiceNow
+- 🌐 **Certified Application Developer (CAD)** — ServiceNow
 
 ---
 
